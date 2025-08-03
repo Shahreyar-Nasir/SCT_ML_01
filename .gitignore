@@ -1,0 +1,51 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Environment variables/settings
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE/editor configs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS and general
+.DS_Store
+Thumbs.db
+
+# Datasets / outputs (add your real dataset names if needed)
+*.xlsx
+*.h5
+*.db
+data/
+outputs/
+models/
+checkpoints/
+
+# Logs and miscellaneous
+*.log
+
+# If you use pipenv or conda:
+Pipfile.lock
+*.egg-info/
+*.egg
+
+# Ignore build artifacts
+build/
+dist/
+
+# Mac system files
+*.DS_Store
+

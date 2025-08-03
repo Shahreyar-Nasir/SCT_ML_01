@@ -1,0 +1,18 @@
+# Set default behavior to automatically normalize line endings
+* text=auto
+
+# Jupyter notebooks
+*.ipynb text eol=lf
+
+# Data files
+*.csv text eol=lf
+
+# Python files
+*.py text eol=lf
+
+# Text files
+*.txt text eol=lf
+*.md text eol=lf
+
+# Requirements
+requirements.txt text eol=lf
